@@ -1,0 +1,1 @@
+# write-a-function-that-receive-marks-received-by-a-student-on-3-subjects-and-return-the-average-
